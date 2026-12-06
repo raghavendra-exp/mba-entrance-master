@@ -27,8 +27,8 @@ export const examComparisonData: ExamComparisonRow[] = [
   {
     feature: 'Sections',
     featureHindi: 'अनुभाग (Sections)',
-    cat: '3 Sections:\n1. VARC (24 Q)\n2. DILR (20 Q)\n3. QA (22 Q)',
-    xat: 'Part 1: VALR (26 Q), DM (21 Q), QA-DI (28 Q)\nPart 2: Mock Keyboard (5m)\nPart 3: GK (25 Q) & Essay',
+    cat: '3 Sections:\n1. VARC (24 Q)\n2. DILR (22 Q)\n3. QA (22 Q)',
+    xat: 'Part 1: VALR (26 Q), DM (21 Q), QA-DI (28 Q)\nPart 2: GK (20 Q)',
     snap: '3 Sections:\n1. General English (15 Q)\n2. A&LR (25 Q)\n3. QA, DI & DS (20 Q)',
     nmat: '3 Sections:\n1. Language Skills (36 Q)\n2. Quantitative Skills (36 Q)\n3. Logical Reasoning (36 Q)'
   },
@@ -36,15 +36,15 @@ export const examComparisonData: ExamComparisonRow[] = [
     feature: 'Duration',
     featureHindi: 'समय अवधि',
     cat: '120 Minutes (40 mins strictly per section)',
-    xat: '210 Minutes (170 mins for Part 1 + 5 mins keyboard + 35 mins GK & Essay)',
+    xat: '180 Minutes (170 mins for Part 1 + 10 mins for Part 2 GK)',
     snap: '60 Minutes total (Speed test; NO sectional time limits)',
     nmat: '120 Minutes (Language: 28m, Quant: 52m, LR: 40m - sectional timers)'
   },
   {
     feature: 'Total Questions',
     featureHindi: 'कुल प्रश्न',
-    cat: '66 Questions',
-    xat: '95 Questions + 1 Essay prompt',
+    cat: '68 Questions (204 Marks)',
+    xat: '95 Questions (75 Part 1 + 20 GK)',
     snap: '60 Questions',
     nmat: '108 Questions'
   },
@@ -52,7 +52,7 @@ export const examComparisonData: ExamComparisonRow[] = [
     feature: 'Marking Scheme',
     featureHindi: 'अंकन योजना',
     cat: '+3 marks for correct MCQ/TITA',
-    xat: '+1 mark for correct in Part 1; GK 1 mark each',
+    xat: '+1 mark for correct in Part 1 & GK',
     snap: '+1 mark for correct answer',
     nmat: 'Scaled Score: 36 to 360 (12 to 120 per section)'
   },
@@ -60,7 +60,7 @@ export const examComparisonData: ExamComparisonRow[] = [
     feature: 'Negative Marking',
     featureHindi: 'नकारात्मक अंकन',
     cat: '-1 mark for incorrect MCQ; 0 for Non-MCQ TITA',
-    xat: '-0.25 mark for incorrect; -0.10 for >8 unattempted; 0 in GK',
+    xat: '-0.25 mark for incorrect; -0.10 for >12 unattempted; 0 in GK',
     snap: '-0.25 mark (25% deduction) for incorrect answers',
     nmat: 'NO NEGATIVE MARKING (Candidates should attempt all)'
   },

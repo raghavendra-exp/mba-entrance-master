@@ -41,7 +41,7 @@ export const Header: React.FC<HeaderProps> = ({
     setSelectedExam(exam);
     const defaultVersion: Record<ExamId, ExamVersion> = {
       CAT: 'CAT-2026',
-      XAT: 'XAT-2026',
+      XAT: 'XAT-2027',
       SNAP: 'SNAP-2026',
       NMAT: 'NMAT-2026'
     };
@@ -142,21 +142,22 @@ export const Header: React.FC<HeaderProps> = ({
               className="text-xs font-medium pl-7 pr-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer"
             >
               <optgroup label="CAT Versions">
-                <option value="CAT-2026">CAT 2026 (Upcoming)</option>
+                <option value="CAT-2026">CAT 2026 (Answer Key)</option>
                 <option value="CAT-2025">CAT 2025</option>
                 <option value="CAT-2024">CAT 2024</option>
               </optgroup>
               <optgroup label="XAT Versions">
-                <option value="XAT-2026">XAT 2026 (Upcoming)</option>
+                <option value="XAT-2027">XAT 2027 (Open)</option>
+                <option value="XAT-2026">XAT 2026</option>
                 <option value="XAT-2025">XAT 2025</option>
                 <option value="XAT-2024">XAT 2024</option>
               </optgroup>
               <optgroup label="SNAP Versions">
-                <option value="SNAP-2026">SNAP 2026 (Upcoming)</option>
+                <option value="SNAP-2026">SNAP 2026 (Dec Exams)</option>
                 <option value="SNAP-2025">SNAP 2025</option>
               </optgroup>
               <optgroup label="NMAT Versions">
-                <option value="NMAT-2026">NMAT 2026 (Upcoming)</option>
+                <option value="NMAT-2026">NMAT 2026 (Ongoing)</option>
                 <option value="NMAT-2025">NMAT 2025</option>
               </optgroup>
             </select>

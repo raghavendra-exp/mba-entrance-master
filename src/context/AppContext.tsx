@@ -81,10 +81,22 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     return 'light';
   });
 
+  const defaultExamVersionMap: Record<ExamId, ExamVersion> = {
+    CAT: 'CAT-2026',
+    XAT: 'XAT-2027',
+    SNAP: 'SNAP-2026',
+    NMAT: 'NMAT-2026'
+  };
+
   const [currentPage, setCurrentPageState] = useState<NavPage>('home');
   const [pageParams, setPageParams] = useState<Record<string, string>>({});
-  const [selectedExam, setSelectedExam] = useState<ExamId>('CAT');
+  const [selectedExam, setSelectedExamState] = useState<ExamId>('CAT');
   const [selectedVersion, setSelectedVersion] = useState<ExamVersion>('CAT-2026');
+
+  const setSelectedExam = (exam: ExamId) => {
+    setSelectedExamState(exam);
+    setSelectedVersion(prev => (prev.startsWith(`${exam}-`) ? prev : defaultExamVersionMap[exam]));
+  };
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [breadcrumbs, setBreadcrumbs] = useState<BreadcrumbItem[]>([
     { label: 'Home', labelHindi: 'मुख्य पृष्ठ', page: 'home' }

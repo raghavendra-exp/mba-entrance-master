@@ -25,7 +25,7 @@ export const ExamStrategyView: React.FC = () => {
       ],
       sectionApproach: [
         { section: 'VARC (24 Questions - 40 Mins)', timing: '24 mins for 4 RC passages + 16 mins for 8 VA questions', target: 'Attempt 16-18 Qs with 85%+ accuracy', approach: 'Eliminate options using extreme word traps (always, never, definitely). Do Para Jumbles and Summary carefully.' },
-        { section: 'DILR (20 Questions - 40 Mins)', timing: 'Spend first 4 mins scanning all 4 sets; 18 mins per chosen set', target: 'Solve 2 complete sets (10 Qs) for 98+ percentile', approach: 'Set selection is everything. Pick the 2 most structured tabular/matrix sets first. If stuck for 10 mins, abandon and switch.' },
+        { section: 'DILR (22 Questions - 40 Mins)', timing: 'Spend first 4 mins scanning all sets; ~15-18 mins per chosen set', target: 'Solve 2-3 complete sets (10-14 Qs) for 98+ percentile', approach: 'Set selection is everything. Pick the most structured tabular/matrix sets first. If stuck for 10 mins, abandon and switch.' },
         { section: 'QA (22 Questions - 40 Mins)', timing: 'Round 1: 15 mins (easy sitters) | Round 2: 20 mins (moderate) | Round 3: 5 mins', target: 'Attempt 12-14 Qs with 90%+ accuracy', approach: 'Never get ego-trapped by a difficult question. Arithmetic (8 Qs) + Algebra (7 Qs) together form 70% of the paper.' }
       ],
       goldenRules: [
@@ -42,7 +42,7 @@ export const ExamStrategyView: React.FC = () => {
 
     XAT: {
       title: 'XAT Strategic Playbook (XLRI Jamshedpur Focus)',
-      subtitle: '210 Minutes comprehensive test. Master Decision Making and balanced Part 1 time management.',
+      subtitle: '180 Minutes comprehensive test (170m Part 1 + 10m GK). Master Decision Making and balanced Part 1 time management.',
       phases: [
         { name: 'Phase 1: Decision Making Foundations', tips: ['Understand ethical frameworks: utilitarianism vs deontological duty.', 'Solve past 10 years official XAT Decision Making caselets.', 'Learn to spot extreme or emotionally biased options.'] },
         { name: 'Phase 2: High-Difficulty Quant & VALR', tips: ['XAT Quant has a higher geometry and algebra complexity than CAT.', 'Practice poem comprehension and critical reasoning inference.', 'Learn to solve multi-page DI caselets with arithmetic calculations.'] }
@@ -51,17 +51,17 @@ export const ExamStrategyView: React.FC = () => {
         { section: 'VALR (26 Qs - Part 1 Pool)', timing: 'Suggested: 50-55 Minutes', target: '15-17 Questions', approach: 'Critical reasoning and nuanced reading. Read each paragraph carefully to grasp underlying philosophical metaphors.' },
         { section: 'Decision Making (21 Qs - Part 1 Pool)', timing: 'Suggested: 50-55 Minutes', target: '14-16 Questions (Crucial for XLRI cutoff)', approach: 'Focus on multi-stakeholder balance. Choose solutions that protect ethics, follow due inquiry process, and sustain business viability.' },
         { section: 'QA-DI (28 Qs - Part 1 Pool)', timing: 'Suggested: 60-65 Minutes', target: '14-16 Questions', approach: 'Higher level of math difficulty. Look for direct arithmetic and geometry problems before attacking dense DI caselets.' },
-        { section: 'GK & Essay (Part 2 - 35 Mins)', timing: '25 GK Qs (15 mins) + 1 Essay (20 mins)', target: '15+ GK Qs; Well-structured Essay', approach: 'GK has NO negative marking. Essay is evaluated for candidates shortlisted for interview; use clear arguments and balanced structure.' }
+        { section: 'General Knowledge (Part 2 - 10 Mins)', timing: '20 GK Qs (8 Static + 12 Current Affairs)', target: '12+ GK Qs (No negative marks)', approach: 'GK has NO negative marking. Attempt all 20 questions. Scores are evaluated during XLRI final interview stages.' }
       ],
       goldenRules: [
-        'Beware of the unattempted question penalty! A deduction of -0.10 marks applies for more than 8 consecutive unattempted questions in Part 1.',
+        'Beware of the unattempted question penalty! A deduction of -0.10 marks applies for every unattempted question beyond 12 skips in Part 1.',
         'Decision Making sectional cutoff is strictly enforced by XLRI (typically 75+ %ile for BM and HRM). Never neglect DM.',
         'Part 1 allows free section switching. Manage your 170-minute pool prudently between VALR, DM, and QA-DI.'
       ],
       finalWeekPlan: [
-        'Review recent business news, corporate acquisitions, and RBI policies for XAT GK.',
-        'Practice writing 2 essays under 20-minute timed conditions.',
-        'Review Decision Making heuristic principles.'
+        'Review recent business news, RBI Dec 2026 MPC changes, corporate acquisitions, and appointments for XAT GK.',
+        'Review Decision Making heuristic principles and stakeholder checklists.',
+        'Take full 180-minute timed Part 1 + Part 2 simulations.'
       ]
     },
 

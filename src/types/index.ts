@@ -4,7 +4,7 @@ export type ExamId = 'CAT' | 'XAT' | 'SNAP' | 'NMAT';
 
 export type ExamVersion = 
   | 'CAT-2026' | 'CAT-2025' | 'CAT-2024'
-  | 'XAT-2026' | 'XAT-2025' | 'XAT-2024'
+  | 'XAT-2027' | 'XAT-2026' | 'XAT-2025' | 'XAT-2024'
   | 'SNAP-2026' | 'SNAP-2025'
   | 'NMAT-2026' | 'NMAT-2025';
 

@@ -7,12 +7,12 @@ export const catVersions: Record<string, ExamInfo> = {
     name: 'CAT 2026',
     fullName: 'Common Admission Test 2026',
     fullNameHindi: 'कॉमन एडमिशन टेस्ट 2026 (कैट)',
-    conductingBody: 'Rotating Indian Institute of Management (IIM Kozhikode / IIM Calcutta cycle)',
-    conductingBodyHindi: 'रोटेटिंग भारतीय प्रबंधन संस्थान (आईआईएम चक्र)',
+    conductingBody: 'Indian Institute of Management Indore (IIM Indore)',
+    conductingBodyHindi: 'भारतीय प्रबंधन संस्थान इंदौर (IIM Indore)',
     examLevel: 'National Level Postgraduate Entrance Examination',
     frequency: 'Once a year (Last Sunday of November)',
     mode: 'Computer Based Test (CBT) across ~170 cities in 3 sessions',
-    status: 'UPCOMING',
+    status: 'EXAMINATION ONGOING',
     officialLinks: {
       officialWebsite: 'https://iimcat.ac.in',
       notification: 'https://iimcat.ac.in',
@@ -22,7 +22,7 @@ export const catVersions: Record<string, ExamInfo> = {
       result: 'https://iimcat.ac.in',
       scorecard: 'https://iimcat.ac.in',
       admission: 'https://iimcat.ac.in',
-      lastVerified: '2026-09-20',
+      lastVerified: '2026-12-06',
     },
     eligibility: {
       qualification: "Bachelor's Degree in any discipline with at least 50% marks or equivalent CGPA (45% for SC/ST/PwD)",
@@ -44,9 +44,9 @@ export const catVersions: Record<string, ExamInfo> = {
       ]
     },
     pattern: {
-      totalQuestions: 66,
+      totalQuestions: 68,
       totalDurationMinutes: 120,
-      totalMarks: '198 Marks',
+      totalMarks: '204 Marks',
       markingScheme: '+3 marks for correct MCQ/TITA, -1 mark for wrong MCQ, 0 for wrong TITA',
       negativeMarkingRule: '-1 mark for each incorrect MCQ; NO negative marking for non-MCQ (Type In The Answer - TITA) questions.',
       negativeMarkingRuleHindi: 'गलत बहुविकल्पीय प्रश्न (MCQ) के लिए -1 अंक; गैर-MCQ (TITA) प्रश्नों के लिए कोई नकारात्मक अंकन नहीं।',
@@ -65,12 +65,12 @@ export const catVersions: Record<string, ExamInfo> = {
         {
           name: 'Data Interpretation & Logical Reasoning (DILR)',
           nameHindi: 'डेटा व्याख्या और तार्किक तर्क (DILR)',
-          questions: 20,
+          questions: 22,
           durationMinutes: 40,
           marksPerQuestion: 3,
           negativeMarks: 1,
           isSectionalTimed: true,
-          questionType: '4 sets of 5 questions each (MCQ and TITA mix)',
+          questionType: 'DILR sets (mix of 4-question and 5-question/6-question sets, MCQ and TITA)',
           description: 'Complex problem-solving based on puzzles, games, charts, matrices, and distributions.'
         },
         {
@@ -87,16 +87,16 @@ export const catVersions: Record<string, ExamInfo> = {
       ]
     },
     importantDates: {
-      notificationDate: 'Last week of July 2026 (Verified official window)',
+      notificationDate: 'Last week of July 2026 (Released)',
       applicationStart: 'First week of August 2026',
-      applicationEnd: 'Third week of September 2026 (5:00 PM)',
-      correctionWindow: 'Fourth week of September 2026',
-      admitCardDate: 'Last week of October 2026 till exam day',
-      examDates: 'Last Sunday of November 2026 (3 Slots: Morning, Afternoon, Evening)',
-      resultDate: 'First week of January 2027',
+      applicationEnd: 'Third week of September 2026 (Closed)',
+      correctionWindow: 'Last week of September 2026 (Completed)',
+      admitCardDate: 'November 2026 (Released)',
+      examDates: 'November 29, 2026 (Sunday — 3 Slots: Morning, Afternoon, Evening)',
+      resultDate: 'First week of January 2027 (Provisional Answer Key: Dec 3; Objection Window: Dec 8–10, 2026)',
       scorecardValidity: 'Valid till December 31, 2027',
-      lastUpdated: '2026-09-25',
-      lastVerified: '2026-09-25'
+      lastUpdated: '2026-12-06',
+      lastVerified: '2026-12-06'
     },
     admissionSummary: {
       topInstitutes: [
@@ -153,15 +153,15 @@ export const catVersions: Record<string, ExamInfo> = {
       criteriaListHindi: ['मानक आईआईएम पात्रता मानदंड लागू रहे।']
     },
     pattern: {
-      totalQuestions: 66,
+      totalQuestions: 68,
       totalDurationMinutes: 120,
-      totalMarks: '198 Marks',
+      totalMarks: '204 Marks',
       markingScheme: '+3 / -1 for MCQ, 0 for TITA',
       negativeMarkingRule: '-1 for wrong MCQ; No negative marking for TITA',
       negativeMarkingRuleHindi: 'MCQ में गलत उत्तर पर -1; TITA में कोई कटौती नहीं।',
       sections: [
         { name: 'VARC', nameHindi: 'VARC', questions: 24, durationMinutes: 40, marksPerQuestion: 3, negativeMarks: 1, isSectionalTimed: true, questionType: '16 RC + 8 VA', description: '4 passages' },
-        { name: 'DILR', nameHindi: 'DILR', questions: 20, durationMinutes: 40, marksPerQuestion: 3, negativeMarks: 1, isSectionalTimed: true, questionType: '4 sets x 5 questions', description: 'Analytical sets' },
+        { name: 'DILR', nameHindi: 'DILR', questions: 22, durationMinutes: 40, marksPerQuestion: 3, negativeMarks: 1, isSectionalTimed: true, questionType: '22 Qs across DILR sets', description: 'Analytical sets' },
         { name: 'QA', nameHindi: 'QA', questions: 22, durationMinutes: 40, marksPerQuestion: 3, negativeMarks: 1, isSectionalTimed: true, questionType: 'Arithmetic, Algebra, etc.', description: 'Quant problems' }
       ]
     },
@@ -221,15 +221,15 @@ export const catVersions: Record<string, ExamInfo> = {
       criteriaListHindi: ['मानक पात्रता मानदंड लागू रहे।']
     },
     pattern: {
-      totalQuestions: 66,
+      totalQuestions: 68,
       totalDurationMinutes: 120,
-      totalMarks: '198 Marks',
+      totalMarks: '204 Marks',
       markingScheme: '+3 / -1 for MCQ, 0 for TITA',
       negativeMarkingRule: '-1 for wrong MCQ; No negative marking for TITA',
       negativeMarkingRuleHindi: 'MCQ में गलत उत्तर पर -1; TITA में कोई कटौती नहीं।',
       sections: [
         { name: 'VARC', nameHindi: 'VARC', questions: 24, durationMinutes: 40, marksPerQuestion: 3, negativeMarks: 1, isSectionalTimed: true, questionType: '16 RC + 8 VA', description: '4 passages' },
-        { name: 'DILR', nameHindi: 'DILR', questions: 20, durationMinutes: 40, marksPerQuestion: 3, negativeMarks: 1, isSectionalTimed: true, questionType: '4 sets x 5 questions', description: 'Analytical sets' },
+        { name: 'DILR', nameHindi: 'DILR', questions: 22, durationMinutes: 40, marksPerQuestion: 3, negativeMarks: 1, isSectionalTimed: true, questionType: '22 Qs across DILR sets', description: 'Analytical sets' },
         { name: 'QA', nameHindi: 'QA', questions: 22, durationMinutes: 40, marksPerQuestion: 3, negativeMarks: 1, isSectionalTimed: true, questionType: 'Arithmetic, Algebra, etc.', description: 'Quant problems' }
       ]
     },

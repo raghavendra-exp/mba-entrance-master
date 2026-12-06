@@ -12,7 +12,7 @@ export const nmatVersions: Record<string, ExamInfo> = {
     examLevel: 'National & International MBA Assessment Test',
     frequency: 'Long testing window from October to December (up to 3 attempts with 15-day gap)',
     mode: 'Computer Delivered Adaptive Testing at test centers or securely proctored Online at Home',
-    status: 'UPCOMING',
+    status: 'EXAMINATION ONGOING',
     officialLinks: {
       officialWebsite: 'https://www.mba.com/exams/nmat',
       notification: 'https://www.mba.com/exams/nmat',
@@ -22,7 +22,7 @@ export const nmatVersions: Record<string, ExamInfo> = {
       result: 'https://www.mba.com/exams/nmat',
       scorecard: 'https://www.mba.com/exams/nmat',
       admission: 'https://www.mba.com/exams/nmat',
-      lastVerified: '2026-09-20',
+      lastVerified: '2026-12-06',
     },
     eligibility: {
       qualification: 'Bachelor’s degree (10+2+3/4) in any discipline from a recognized University with minimum 50% marks in aggregate',
@@ -87,16 +87,16 @@ export const nmatVersions: Record<string, ExamInfo> = {
       ]
     },
     importantDates: {
-      notificationDate: 'First week of August 2026',
-      applicationStart: 'First week of August 2026',
-      applicationEnd: 'Second week of October 2026',
-      correctionWindow: 'Third week of October 2026',
-      admitCardDate: 'Immediately upon exam scheduling via mba.com dashboard',
-      examDates: 'Exam Delivery Window: Mid October 2026 to Mid December 2026',
+      notificationDate: 'August 20, 2026',
+      applicationStart: 'August 20, 2026',
+      applicationEnd: 'October 31, 2026 (Initial Closed) | Retakes: Nov 3 – Dec 17, 2026',
+      correctionWindow: 'Rescheduling Open: August 20 – December 17, 2026',
+      admitCardDate: 'Available on mba.com dashboard (~7 days before booked exam date)',
+      examDates: 'Exam Delivery Window: November 2, 2026 – December 20, 2026',
       resultDate: 'Unofficial score visible immediately after test; Official Scaled Scorecard within 48 hours',
       scorecardValidity: 'Valid for Academic Year 2027-2028',
-      lastUpdated: '2026-09-25',
-      lastVerified: '2026-09-25'
+      lastUpdated: '2026-12-06',
+      lastVerified: '2026-12-06'
     },
     admissionSummary: {
       topInstitutes: [

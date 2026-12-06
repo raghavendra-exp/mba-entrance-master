@@ -1,18 +1,18 @@
 import { ExamInfo } from '../../types';
 
 export const xatVersions: Record<string, ExamInfo> = {
-  'XAT-2026': {
+  'XAT-2027': {
     id: 'XAT',
-    version: 'XAT-2026',
-    name: 'XAT 2026',
-    fullName: 'Xavier Aptitude Test 2026',
-    fullNameHindi: 'जेवियर एप्टीट्यूड टेस्ट 2026 (ज़ैट)',
+    version: 'XAT-2027',
+    name: 'XAT 2027',
+    fullName: 'Xavier Aptitude Test 2027',
+    fullNameHindi: 'जेवियर एप्टीट्यूड टेस्ट 2027 (ज़ैट)',
     conductingBody: 'XLRI Jamshedpur on behalf of XAMI (Xavier Association of Management Institutes)',
     conductingBodyHindi: 'एक्सएलआरआई जमशेदपुर (XAMI की ओर से)',
     examLevel: 'National Level Management Entrance Examination',
     frequency: 'Once a year (First Sunday of January)',
     mode: 'Computer Based Test (Single afternoon session across India)',
-    status: 'UPCOMING',
+    status: 'APPLICATION OPEN',
     officialLinks: {
       officialWebsite: 'https://xatonline.in',
       notification: 'https://xatonline.in',
@@ -22,7 +22,7 @@ export const xatVersions: Record<string, ExamInfo> = {
       result: 'https://xatonline.in',
       scorecard: 'https://xatonline.in',
       admission: 'https://xatonline.in',
-      lastVerified: '2026-09-20',
+      lastVerified: '2026-12-06',
     },
     eligibility: {
       qualification: 'Recognized Bachelor’s degree of minimum three years duration or equivalent in any discipline',
@@ -44,22 +44,22 @@ export const xatVersions: Record<string, ExamInfo> = {
     },
     pattern: {
       totalQuestions: 95,
-      totalDurationMinutes: 210,
-      totalMarks: 'Part 1: 75 Marks + Part 2 (Mock Keyboard 5m) + Part 3: GK (25 Q, 25 Marks) & Essay',
-      markingScheme: '+1 for correct in Part 1; -0.25 for incorrect; -0.10 for >8 unattempted questions; No negative marking in GK',
-      negativeMarkingRule: '-0.25 for wrong answer. A penalty of -0.10 marks per question is deducted for more than 8 consecutive unattempted questions in Part 1. GK has NO negative marking.',
-      negativeMarkingRuleHindi: 'गलत उत्तर पर -0.25 अंक। भाग 1 में 8 से अधिक लगातार अनुत्तरित प्रश्नों पर -0.10 अंक प्रति प्रश्न की कटौती होती है। GK में कोई नकारात्मक अंकन नहीं है।',
+      totalDurationMinutes: 180,
+      totalMarks: 'Part 1: 75 Marks + Part 2: GK (20 Q, 20 Marks)',
+      markingScheme: '+1 for correct in Part 1 & GK; -0.25 for wrong in Part 1; -0.10 for >12 unattempted questions in Part 1; No negative marking in GK',
+      negativeMarkingRule: '-0.25 for wrong answer in Part 1. Up to 12 unattempted questions carry zero penalty; -0.10 marks per question is deducted beyond 12 unattempted questions in Part 1. GK has NO negative marking. Essay writing is assessed during GD/PI rounds rather than inside the CBT window.',
+      negativeMarkingRuleHindi: 'भाग 1 में गलत उत्तर पर -0.25 अंक। 12 अनुत्तरित प्रश्नों तक कोई दंड नहीं; 12 से अधिक अनुत्तरित प्रश्नों पर -0.10 अंक प्रति प्रश्न की कटौती। GK में कोई नकारात्मक अंकन नहीं है।',
       sections: [
         {
           name: 'Verbal Ability & Logical Reasoning (VALR)',
           nameHindi: 'मौखिक क्षमता और तार्किक तर्क (VALR)',
           questions: 26,
-          durationMinutes: 170, // Shared in Part 1
+          durationMinutes: 170,
           marksPerQuestion: 1,
           negativeMarks: 0.25,
           isSectionalTimed: false,
-          questionType: 'Reading Comprehension, Critical Reasoning, Poem Comprehension, Vocabulary, Analogy',
-          description: 'Part of 170-minute Part 1 pool. Candidate can distribute time across VALR, DM, and QA-DI.'
+          questionType: 'Reading Comprehension, Critical Reasoning, Poem Comprehension, Vocabulary, Grammar, Para Jumbles',
+          description: 'Part of 170-minute Part 1 pool. Candidate can distribute time freely across VALR, DM, and QA-DI.'
         },
         {
           name: 'Decision Making (DM)',
@@ -84,29 +84,29 @@ export const xatVersions: Record<string, ExamInfo> = {
           description: 'Comprehensive evaluation of mathematical rigour and multi-step data interpretation.'
         },
         {
-          name: 'General Knowledge (GK) & Essay',
-          nameHindi: 'सामान्य ज्ञान (GK) और निबंध',
-          questions: 25,
-          durationMinutes: 35,
+          name: 'General Knowledge (GK)',
+          nameHindi: 'सामान्य ज्ञान (GK)',
+          questions: 20,
+          durationMinutes: 10,
           marksPerQuestion: 1,
           negativeMarks: 0,
           isSectionalTimed: true,
-          questionType: '25 GK MCQs (Current Affairs + Static GK) + 1 Analytical Essay prompt',
-          description: 'Part 3 (30-35 mins). GK marks are not counted towards XAT percentile for XLRI shortlist, but reviewed during PI.'
+          questionType: '20 GK MCQs (8 Static GK + 12 Current Affairs)',
+          description: 'Part 2 (10 mins). GK marks do not count toward XAT percentile shortlisting, but are evaluated by XLRI during final PI rounds.'
         }
       ]
     },
     importantDates: {
-      notificationDate: 'Second week of July 2026',
-      applicationStart: 'Third week of July 2026',
-      applicationEnd: 'Last week of November 2026',
-      correctionWindow: 'First week of December 2026',
-      admitCardDate: 'Third week of December 2026',
-      examDates: 'First Sunday of January 2027 (2:00 PM to 5:30 PM)',
+      notificationDate: 'July 2026',
+      applicationStart: 'July 2026',
+      applicationEnd: 'December 6, 2026 (Closes Today)',
+      correctionWindow: 'Mid-December 2026 (via xatonline.in)',
+      admitCardDate: 'December 20, 2026 (Tentative)',
+      examDates: 'January 3, 2027 (Sunday, 2:00 PM to 5:00 PM)',
       resultDate: 'Third week of January 2027',
       scorecardValidity: 'Valid for 1 year (Academic Session 2027-2029)',
-      lastUpdated: '2026-09-25',
-      lastVerified: '2026-09-25'
+      lastUpdated: '2026-12-06',
+      lastVerified: '2026-12-06'
     },
     admissionSummary: {
       topInstitutes: [
@@ -117,16 +117,92 @@ export const xatVersions: Record<string, ExamInfo> = {
       ],
       selectionStages: [
         'Stage 1: XAT Sectional & Overall Percentile Shortlist (BM & HRM have distinct sectional cutoffs)',
-        'Stage 2: Group Discussion (GD) / Personal Interview (PI) + Essay Evaluation',
-        'Stage 3: Final Selection based on XAT Score, Interview, Academic Background, Work Experience, and Essay'
+        'Stage 2: Group Discussion (GD) / Personal Interview (PI) + Written Essay Evaluation during interview phase',
+        'Stage 3: Final Selection based on XAT Score, Interview, Academic Background, Work Experience, and GK'
       ],
       weightageOverview: 'XLRI gives strong emphasis to Decision Making sectional score and PI communication clarity.'
     },
     historicalCutoffs: [
-      { category: 'XLRI BM (Business Management)', percentileScore: 'Overall: 96+ %ile (VALR: 75+, DM: 75+, QA: 85+)', remarks: 'Calls for male engineers; slight relaxations for non-engineers/female candidates' },
-      { category: 'XLRI HRM (Human Resource Management)', percentileScore: 'Overall: 93-95+ %ile (VALR: 80+, DM: 75+, QA: 75+)', remarks: 'High weightage on VALR and Decision Making' },
-      { category: 'XIMB Bhubaneswar', percentileScore: 'Overall: 90-92+ %ile', remarks: 'Domaiciled Odisha candidates have separate criteria' },
+      { category: 'XLRI BM (Business Management)', percentileScore: 'Overall: 94-96+ %ile (Male: ~94+, Female: ~88+)', remarks: 'Sectional cutoffs apply across VALR, DM, and QADI' },
+      { category: 'XLRI HRM (Human Resource Management)', percentileScore: 'Overall: 90-95+ %ile (Male Eng: 92+, Non-Eng: 90+)', remarks: 'Female cutoffs ~84-87%ile; strong weightage on VALR & DM' },
+      { category: 'XIMB Bhubaneswar', percentileScore: 'Overall: 90-92+ %ile', remarks: 'Domiciled Odisha candidates have separate criteria' },
       { category: 'IMT Ghaziabad / GIM Goa / TAPMI', percentileScore: 'Overall: 85-90 %ile', remarks: 'Good profile-based shortlists available' }
+    ]
+  },
+
+  'XAT-2026': {
+    id: 'XAT',
+    version: 'XAT-2026',
+    name: 'XAT 2026',
+    fullName: 'Xavier Aptitude Test 2026',
+    fullNameHindi: 'जेवियर एप्टीट्यूड टेस्ट 2026 (ज़ैट)',
+    conductingBody: 'XLRI Jamshedpur on behalf of XAMI',
+    conductingBodyHindi: 'एक्सएलआरआई जमशेदपुर (XAMI की ओर से)',
+    examLevel: 'National Level Management Entrance Examination',
+    frequency: 'Once a year (First Sunday of January)',
+    mode: 'Computer Based Test (Single afternoon session across India)',
+    status: 'COMPLETED',
+    officialLinks: {
+      officialWebsite: 'https://xatonline.in',
+      notification: 'https://xatonline.in',
+      registration: 'https://xatonline.in',
+      syllabus: 'https://xatonline.in',
+      admitCard: 'https://xatonline.in',
+      result: 'https://xatonline.in',
+      scorecard: 'https://xatonline.in',
+      admission: 'https://xatonline.in',
+      lastVerified: '2026-12-06',
+    },
+    eligibility: {
+      qualification: 'Recognized Bachelor’s degree of minimum three years duration or equivalent',
+      minimumMarks: 'Pass in Graduation',
+      finalYearEligible: true,
+      ageLimit: 'No age limit',
+      workExRequired: 'Not mandatory',
+      criteriaList: [
+        'Recognized Bachelor’s degree of minimum three years duration in any discipline.',
+        'Final year graduation students were eligible.'
+      ],
+      criteriaListHindi: [
+        'किसी भी विषय में न्यूनतम तीन वर्ष की स्नातक डिग्री।',
+        'स्नातक अंतिम वर्ष के छात्र पात्र थे।'
+      ]
+    },
+    pattern: {
+      totalQuestions: 95,
+      totalDurationMinutes: 180,
+      totalMarks: 'Part 1: 75 Marks + Part 2: GK (20 Q, 20 Marks)',
+      markingScheme: '+1 for correct in Part 1 & GK; -0.25 for incorrect; -0.10 for >12 unattempted; 0 in GK',
+      negativeMarkingRule: '-0.25 for wrong answer in Part 1; -0.10 beyond 12 unattempted questions. GK had NO negative marking.',
+      negativeMarkingRuleHindi: 'भाग 1 में गलत उत्तर पर -0.25; 12 से अधिक अनुत्तरित प्रश्नों पर -0.10; GK में कोई नकारात्मक अंकन नहीं।',
+      sections: [
+        { name: 'VALR', nameHindi: 'VALR', questions: 26, durationMinutes: 170, marksPerQuestion: 1, negativeMarks: 0.25, isSectionalTimed: false, questionType: 'Verbal & LR', description: 'Part 1 Pool (170m)' },
+        { name: 'Decision Making', nameHindi: 'Decision Making', questions: 21, durationMinutes: 170, marksPerQuestion: 1, negativeMarks: 0.25, isSectionalTimed: false, questionType: 'Caselets', description: 'Part 1 Pool (170m)' },
+        { name: 'QA & DI', nameHindi: 'QA & DI', questions: 28, durationMinutes: 170, marksPerQuestion: 1, negativeMarks: 0.25, isSectionalTimed: false, questionType: 'Quant & DI', description: 'Part 1 Pool (170m)' },
+        { name: 'General Knowledge (GK)', nameHindi: 'सामान्य ज्ञान (GK)', questions: 20, durationMinutes: 10, marksPerQuestion: 1, negativeMarks: 0, isSectionalTimed: true, questionType: '8 Static + 12 Current Affairs', description: 'Part 2 (10m)' }
+      ]
+    },
+    importantDates: {
+      notificationDate: 'July 2025',
+      applicationStart: 'July 2025',
+      applicationEnd: 'December 2025',
+      correctionWindow: 'December 2025',
+      admitCardDate: 'December 2025',
+      examDates: 'January 4, 2026 (2:00 PM to 5:00 PM)',
+      resultDate: 'January 16, 2026',
+      scorecardValidity: 'Valid for Academic Session 2026-2028',
+      lastUpdated: '2026-12-06',
+      lastVerified: '2026-12-06'
+    },
+    admissionSummary: {
+      topInstitutes: ['XLRI Jamshedpur, XLRI Delhi-NCR, XIMB, IMT Ghaziabad, GIM Goa, TAPMI'],
+      selectionStages: ['XAT Score -> GD/PI-WAT -> Final Offer'],
+      weightageOverview: 'Official XLRI 2026 shortlisting criteria applied.'
+    },
+    historicalCutoffs: [
+      { category: 'XLRI BM (Male)', percentileScore: 'Overall: 94.0 %ile', remarks: 'Female / Third Gender: 88.0 %ile' },
+      { category: 'XLRI HRM (Male Eng / Non-Eng)', percentileScore: '92.0 %ile / 90.0 %ile', remarks: 'Female Eng: 87.0 %ile | Female Non-Eng: 84.0 %ile' },
+      { category: 'XIMB / IMT / GIM', percentileScore: '85-91 %ile', remarks: 'Program-specific cutoffs' }
     ]
   },
 

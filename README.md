@@ -30,7 +30,7 @@ SYLLABUS ➔ CONCEPT ➔ BOOKS ➔ PRACTICE ➔ PYQ ➔ MOCK ➔ ANALYSIS ➔ RE
 
 ### 1. 📚 Complete Examination Deep Dives
 * **Independent Modules** for CAT, XAT, SNAP, and NMAT.
-* **Historical Pattern Shifts**: Track pattern, question count, and marking changes across 2024, 2025, and 2026.
+* **Historical Pattern Shifts**: Track pattern, question count, and marking changes across 2024, 2025, 2026, and 2027 cycles (e.g., CAT 68-question pattern, XAT 180-minute format & 12-skip rule).
 * **Factual Side-by-Side Comparison Matrix**: Sections, question count, duration, negative marking, unattempted penalties, normalisation, and participating institutes.
 
 ### 2. 🧠 Authentic Question Bank (1,228+ Questions)
@@ -48,8 +48,8 @@ SYLLABUS ➔ CONCEPT ➔ BOOKS ➔ PRACTICE ➔ PYQ ➔ MOCK ➔ ANALYSIS ➔ RE
 
 ### 4. 📝 Realistic Mock Test Engine
 * True-to-exam interfaces:
-  * **CAT**: 66 questions, strict 40-minute sectional locks, +3 / -1 marking, TITA questions.
-  * **XAT**: 210 minutes, Part 1 & Part 2, unattempted question penalty deduction after 8 blanks.
+  * **CAT**: 68 questions (204 marks), strict 40-minute sectional locks, +3 / -1 marking, TITA questions.
+  * **XAT**: 180 minutes (170m Part 1 + 10m GK), unattempted question penalty deduction after 12 skips.
   * **SNAP**: 60 questions in 60 minutes speed-run.
   * **NMAT**: Adaptive sectional countdowns, score range 36–360.
 * Interactive question palette (Answered, Marked for Review, Unvisited, Answered & Marked).

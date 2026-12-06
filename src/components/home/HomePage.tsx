@@ -24,6 +24,11 @@ import {
 import { useApp } from '../../context/AppContext';
 import { ExamId } from '../../types';
 import { questionsData } from '../../data/questions';
+import { catVersions } from '../../data/exams/cat';
+import { xatVersions } from '../../data/exams/xat';
+import { snapVersions } from '../../data/exams/snap';
+import { nmatVersions } from '../../data/exams/nmat';
+import { StatusBadge } from '../common/StatusBadge';
 
 export const HomePage: React.FC = () => {
   const { language, setSelectedExam, setCurrentPage, setBreadcrumbs } = useApp();
@@ -127,16 +132,19 @@ export const HomePage: React.FC = () => {
                   Common Admission Test
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">
-                  VARC (24 Q) • DILR (20 Q) • QA (22 Q)
+                  VARC (24 Q) • DILR (22 Q) • QA (22 Q)
                 </p>
               </div>
               <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                66 Questions in 120 Minutes with strict 40-minute sectional timers and +3 / -1 marking scheme.
+                68 Questions in 120 Minutes with strict 40-minute sectional timers and +3 / -1 marking scheme.
               </p>
             </div>
-            <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-blue-600 dark:text-blue-400">
-              <span>Explore CAT Module</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2 text-xs font-bold text-blue-600 dark:text-blue-400">
+              <StatusBadge status={catVersions['CAT-2026'].status} className="!text-[9px] !px-2 !py-0.5" />
+              <span className="inline-flex items-center gap-1 shrink-0">
+                <span>Explore CAT</span>
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+              </span>
             </div>
           </div>
 
@@ -163,12 +171,15 @@ export const HomePage: React.FC = () => {
                 </p>
               </div>
               <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                210 Minutes comprehensive test featuring the hallmark Decision Making section and analytical essay writing.
+                180 Minutes comprehensive test (95 Qs) featuring Decision Making, VALR, QA-DI & General Knowledge.
               </p>
             </div>
-            <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-purple-600 dark:text-purple-400">
-              <span>Explore XAT Module</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2 text-xs font-bold text-purple-600 dark:text-purple-400">
+              <StatusBadge status={xatVersions['XAT-2027'].status} className="!text-[9px] !px-2 !py-0.5" />
+              <span className="inline-flex items-center gap-1 shrink-0">
+                <span>Explore XAT</span>
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+              </span>
             </div>
           </div>
 
@@ -198,9 +209,12 @@ export const HomePage: React.FC = () => {
                 High-speed 60 questions in 60 minutes with NO sectional timing. Candidate may take up to 3 attempts in December.
               </p>
             </div>
-            <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-emerald-600 dark:text-emerald-400">
-              <span>Explore SNAP Module</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2 text-xs font-bold text-emerald-600 dark:text-emerald-400">
+              <StatusBadge status={snapVersions['SNAP-2026'].status} className="!text-[9px] !px-2 !py-0.5" />
+              <span className="inline-flex items-center gap-1 shrink-0">
+                <span>Explore SNAP</span>
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+              </span>
             </div>
           </div>
 
@@ -230,9 +244,12 @@ export const HomePage: React.FC = () => {
                 Computer-delivered adaptive test with scaled scores (36-360) and ZERO negative marking over a 70-day window.
               </p>
             </div>
-            <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-amber-600 dark:text-amber-400">
-              <span>Explore NMAT Module</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2 text-xs font-bold text-amber-600 dark:text-amber-400">
+              <StatusBadge status={nmatVersions['NMAT-2026'].status} className="!text-[9px] !px-2 !py-0.5" />
+              <span className="inline-flex items-center gap-1 shrink-0">
+                <span>Explore NMAT</span>
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+              </span>
             </div>
           </div>
         </div>

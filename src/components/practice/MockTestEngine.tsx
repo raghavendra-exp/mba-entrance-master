@@ -46,7 +46,7 @@ export const MockTestEngine: React.FC = () => {
   const buildExamSections = (exam: ExamId): SectionConfig[] => {
     if (exam === 'CAT') {
       const varc = questionsData.filter(q => q.subject === 'VARC').slice(0, 24);
-      const dilr = questionsData.filter(q => q.subject === 'DILR').slice(0, 20);
+      const dilr = questionsData.filter(q => q.subject === 'DILR').slice(0, 22);
       const qa = questionsData.filter(q => q.subject === 'Quantitative Aptitude').slice(0, 22);
       return [
         { name: 'VARC (Verbal Ability & Reading Comprehension)', durationMinutes: 40, questions: varc },
@@ -57,10 +57,10 @@ export const MockTestEngine: React.FC = () => {
       const valr = questionsData.filter(q => q.subject === 'VARC').slice(0, 26);
       const dm = questionsData.filter(q => q.subject === 'Decision Making' || q.type === 'DM').slice(0, 21);
       const qadi = questionsData.filter(q => q.subject === 'Quantitative Aptitude' || q.subject === 'DILR').slice(0, 28);
-      const gk = questionsData.filter(q => q.subject === 'General Knowledge').slice(0, 25);
+      const gk = questionsData.filter(q => q.subject === 'General Knowledge').slice(0, 20);
       return [
         { name: 'Part 1: VALR, Decision Making & QA-DI', durationMinutes: 170, questions: [...valr, ...dm, ...qadi] },
-        { name: 'Part 2: General Knowledge (GK)', durationMinutes: 25, questions: gk }
+        { name: 'Part 2: General Knowledge (GK)', durationMinutes: 10, questions: gk }
       ];
     } else if (exam === 'SNAP') {
       const eng = questionsData.filter(q => q.subject === 'VARC').slice(0, 15);
@@ -173,11 +173,12 @@ export const MockTestEngine: React.FC = () => {
     let unattemptedCount = 0;
     const weakTopicsMap: Record<string, number> = {};
 
-    const sectionBreakdown = sections.map(sec => {
+    const sectionBreakdown = sections.map((sec, secIdx) => {
       let secScore = 0;
       let secCorrect = 0;
       let secIncorrect = 0;
       let secUnattempted = 0;
+      const isXatGk = selectedExam === 'XAT' && secIdx === 1;
 
       sec.questions.forEach(q => {
         const uAns = userAnswers[q.id];
@@ -196,10 +197,15 @@ export const MockTestEngine: React.FC = () => {
           incorrectCount++;
           weakTopicsMap[q.topic] = (weakTopicsMap[q.topic] || 0) + 1;
           if (selectedExam === 'CAT' && q.type !== 'TITA') secScore -= 1;
-          else if (selectedExam === 'XAT') secScore -= 0.25;
+          else if (selectedExam === 'XAT' && !isXatGk) secScore -= 0.25;
           else if (selectedExam === 'SNAP') secScore -= 0.25;
         }
       });
+
+      // XAT Part 1 unattempted penalty: -0.10 per question beyond 12 skipped questions
+      if (selectedExam === 'XAT' && secIdx === 0 && secUnattempted > 12) {
+        secScore -= (secUnattempted - 12) * 0.1;
+      }
 
       totalScore += secScore;
       const secAcc = secCorrect + secIncorrect > 0 ? (secCorrect / (secCorrect + secIncorrect)) * 100 : 0;
@@ -228,7 +234,7 @@ export const MockTestEngine: React.FC = () => {
       date: new Date().toISOString().split('T')[0],
       totalTimeSeconds: totalTimeElapsed,
       totalScore: Math.round(totalScore * 100) / 100,
-      maxScore: selectedExam === 'CAT' ? 198 : selectedExam === 'XAT' ? 100 : selectedExam === 'SNAP' ? 60 : 360,
+      maxScore: selectedExam === 'CAT' ? 204 : selectedExam === 'XAT' ? 95 : selectedExam === 'SNAP' ? 60 : 360,
       correctCount,
       incorrectCount,
       unattemptedCount,

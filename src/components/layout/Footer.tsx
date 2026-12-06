@@ -121,7 +121,7 @@ export const Footer: React.FC = () => {
             <span>Official Source Trust</span>
           </h2>
           <p className="text-slate-500 dark:text-slate-400 leading-relaxed text-[11px]">
-            All exam dates, fees, syllabus guidelines, and eligibility criteria are mapped directly to official conveners. We maintain full version history across 2024, 2025, and 2026 cycles.
+            All exam dates, fees, syllabus guidelines, and eligibility criteria are mapped directly to official conveners. We maintain full version history across 2024, 2025, 2026, and 2027 cycles.
           </p>
           <div className="pt-1">
             <span className="inline-block px-2 py-1 rounded bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 font-semibold text-[10px] border border-emerald-200 dark:border-emerald-800">

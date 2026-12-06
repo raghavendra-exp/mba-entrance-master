@@ -20,14 +20,24 @@ import { xatVersions } from '../../data/exams/xat';
 import { snapVersions } from '../../data/exams/snap';
 import { nmatVersions } from '../../data/exams/nmat';
 import { StatusBadge } from '../common/StatusBadge';
-import { ExamInfo } from '../../types';
+import { ExamInfo, ExamVersion } from '../../types';
 
 export const ExamOverview: React.FC = () => {
-  const { selectedExam, selectedVersion, language, setCurrentPage, setBreadcrumbs } = useApp();
+  const { selectedExam, selectedVersion, setSelectedVersion, language, setCurrentPage, setBreadcrumbs } = useApp();
+
+  const getExamVersionsMap = (): Record<string, ExamInfo> => {
+    if (selectedExam === 'CAT') return catVersions;
+    if (selectedExam === 'XAT') return xatVersions;
+    if (selectedExam === 'SNAP') return snapVersions;
+    return nmatVersions;
+  };
+
+  const versionsMap = getExamVersionsMap();
+  const availableVersions = Object.keys(versionsMap) as ExamVersion[];
 
   const getExamData = (): ExamInfo => {
     if (selectedExam === 'CAT') return catVersions[selectedVersion] || catVersions['CAT-2026'];
-    if (selectedExam === 'XAT') return xatVersions[selectedVersion] || xatVersions['XAT-2026'];
+    if (selectedExam === 'XAT') return xatVersions[selectedVersion] || xatVersions['XAT-2027'];
     if (selectedExam === 'SNAP') return snapVersions[selectedVersion] || snapVersions['SNAP-2026'];
     return nmatVersions[selectedVersion] || nmatVersions['NMAT-2026'];
   };
@@ -36,6 +46,30 @@ export const ExamOverview: React.FC = () => {
 
   return (
     <div className="space-y-8 animate-in fade-in duration-300">
+      {/* Edition / Version Switcher (Accessible on all screen sizes) */}
+      <div className="flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-slate-900 p-3 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xs">
+        <span className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 px-1">
+          {language === 'HI' ? 'परीक्षा संस्करण / इतिहास:' : 'Exam Cycle & History:'}
+        </span>
+        <div className="flex flex-wrap items-center gap-1.5">
+          {availableVersions.map((ver) => {
+            const isCurrent = exam.version === ver;
+            return (
+              <button
+                key={ver}
+                onClick={() => setSelectedVersion(ver)}
+                className={`px-3 py-1 rounded-xl text-xs font-bold transition-all ${
+                  isCurrent
+                    ? 'bg-blue-600 text-white shadow-xs'
+                    : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700'
+                }`}
+              >
+                {ver}
+              </button>
+            );
+          })}
+        </div>
+      </div>
       {/* Hero Banner */}
       <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-blue-950 to-indigo-950 text-white p-6 sm:p-10 border border-slate-800 shadow-xl">
         <div className="absolute top-0 right-0 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />

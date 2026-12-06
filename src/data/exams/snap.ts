@@ -12,7 +12,7 @@ export const snapVersions: Record<string, ExamInfo> = {
     examLevel: 'University Level National Aptitude Test for 16 SIU Institutes',
     frequency: 'Three test dates in December (Candidate may appear up to 3 times; best score considered)',
     mode: 'Computer Based Test (CBT) across ~84 test cities in India (60 minutes speed test)',
-    status: 'UPCOMING',
+    status: 'EXAMINATION ONGOING',
     officialLinks: {
       officialWebsite: 'https://www.snaptest.org',
       notification: 'https://www.snaptest.org',
@@ -22,7 +22,7 @@ export const snapVersions: Record<string, ExamInfo> = {
       result: 'https://www.snaptest.org',
       scorecard: 'https://www.snaptest.org',
       admission: 'https://www.snaptest.org',
-      lastVerified: '2026-09-20',
+      lastVerified: '2026-12-06',
     },
     eligibility: {
       qualification: 'Graduate from any recognized University / Institution of National Importance with minimum of 50% marks or equivalent grade (45% for SC/ST)',
@@ -86,16 +86,16 @@ export const snapVersions: Record<string, ExamInfo> = {
       ]
     },
     importantDates: {
-      notificationDate: 'First week of August 2026',
-      applicationStart: 'Second week of August 2026',
-      applicationEnd: 'Fourth week of November 2026',
-      correctionWindow: 'Third week of November 2026',
-      admitCardDate: 'First week of December 2026 for Test 1; following weeks for Test 2 & 3',
-      examDates: 'Test 1: Early Dec 2026 | Test 2: Mid Dec 2026 | Test 3: Late Dec 2026',
-      resultDate: 'Second week of January 2027',
+      notificationDate: 'August 2026 (Released)',
+      applicationStart: 'August 2026',
+      applicationEnd: 'November 30, 2026 (Extended Deadline — Closed)',
+      correctionWindow: 'November 2026 (Completed)',
+      admitCardDate: 'Test 1: Dec 7, 2026 | Test 2: Dec 11, 2026 | Test 3: Dec 18, 2026',
+      examDates: 'Test 1: Dec 13, 2026 | Test 2: Dec 19, 2026 | Test 3: Dec 26, 2026',
+      resultDate: 'January 12, 2027',
       scorecardValidity: 'Valid for Academic Year 2027-2029',
-      lastUpdated: '2026-09-25',
-      lastVerified: '2026-09-25'
+      lastUpdated: '2026-12-06',
+      lastVerified: '2026-12-06'
     },
     admissionSummary: {
       topInstitutes: [

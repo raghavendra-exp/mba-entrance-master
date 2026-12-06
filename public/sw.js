@@ -1,5 +1,5 @@
 // Service Worker for MBA Entrance Master India
-const CACHE_NAME = 'mba-entrance-master-v1';
+const CACHE_NAME = 'mba-entrance-master-v2';
 const PRECACHE_URLS = [
   './',
   './index.html',
