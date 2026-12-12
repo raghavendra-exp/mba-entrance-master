@@ -93,10 +93,10 @@ export const catVersions: Record<string, ExamInfo> = {
       correctionWindow: 'Last week of September 2026 (Completed)',
       admitCardDate: 'November 2026 (Released)',
       examDates: 'November 29, 2026 (Sunday — 3 Slots: Morning, Afternoon, Evening)',
-      resultDate: 'First week of January 2027 (Provisional Answer Key: Dec 3; Objection Window: Dec 8–10, 2026)',
+      resultDate: 'Late Dec 2026 / First week of Jan 2027 (Answer Key: Dec 3; Objection Window Dec 8–10 Closed)',
       scorecardValidity: 'Valid till December 31, 2027',
-      lastUpdated: '2026-12-06',
-      lastVerified: '2026-12-06'
+      lastUpdated: '2026-12-12',
+      lastVerified: '2026-12-12'
     },
     admissionSummary: {
       topInstitutes: [

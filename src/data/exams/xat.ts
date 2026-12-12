@@ -12,7 +12,7 @@ export const xatVersions: Record<string, ExamInfo> = {
     examLevel: 'National Level Management Entrance Examination',
     frequency: 'Once a year (First Sunday of January)',
     mode: 'Computer Based Test (Single afternoon session across India)',
-    status: 'APPLICATION OPEN',
+    status: 'APPLICATION CLOSED',
     officialLinks: {
       officialWebsite: 'https://xatonline.in',
       notification: 'https://xatonline.in',
@@ -22,7 +22,7 @@ export const xatVersions: Record<string, ExamInfo> = {
       result: 'https://xatonline.in',
       scorecard: 'https://xatonline.in',
       admission: 'https://xatonline.in',
-      lastVerified: '2026-12-06',
+      lastVerified: '2026-12-12',
     },
     eligibility: {
       qualification: 'Recognized Bachelor’s degree of minimum three years duration or equivalent in any discipline',
@@ -99,14 +99,14 @@ export const xatVersions: Record<string, ExamInfo> = {
     importantDates: {
       notificationDate: 'July 2026',
       applicationStart: 'July 2026',
-      applicationEnd: 'December 6, 2026 (Closes Today)',
+      applicationEnd: 'December 11, 2026 (Extended Deadline — Closed)',
       correctionWindow: 'Mid-December 2026 (via xatonline.in)',
       admitCardDate: 'December 20, 2026 (Tentative)',
       examDates: 'January 3, 2027 (Sunday, 2:00 PM to 5:00 PM)',
       resultDate: 'Third week of January 2027',
       scorecardValidity: 'Valid for 1 year (Academic Session 2027-2029)',
-      lastUpdated: '2026-12-06',
-      lastVerified: '2026-12-06'
+      lastUpdated: '2026-12-12',
+      lastVerified: '2026-12-12'
     },
     admissionSummary: {
       topInstitutes: [

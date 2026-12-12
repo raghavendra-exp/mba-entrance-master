@@ -90,12 +90,12 @@ export const snapVersions: Record<string, ExamInfo> = {
       applicationStart: 'August 2026',
       applicationEnd: 'November 30, 2026 (Extended Deadline — Closed)',
       correctionWindow: 'November 2026 (Completed)',
-      admitCardDate: 'Test 1: Dec 7, 2026 | Test 2: Dec 11, 2026 | Test 3: Dec 18, 2026',
+      admitCardDate: 'Test 1: Dec 7 (Out) | Test 2: Dec 11 (Out) | Test 3: Dec 18, 2026 (Color print mandatory)',
       examDates: 'Test 1: Dec 13, 2026 | Test 2: Dec 19, 2026 | Test 3: Dec 26, 2026',
       resultDate: 'January 12, 2027',
       scorecardValidity: 'Valid for Academic Year 2027-2029',
-      lastUpdated: '2026-12-06',
-      lastVerified: '2026-12-06'
+      lastUpdated: '2026-12-12',
+      lastVerified: '2026-12-12'
     },
     admissionSummary: {
       topInstitutes: [

@@ -147,7 +147,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <option value="CAT-2024">CAT 2024</option>
               </optgroup>
               <optgroup label="XAT Versions">
-                <option value="XAT-2027">XAT 2027 (Open)</option>
+                <option value="XAT-2027">XAT 2027 (Admit Card Soon)</option>
                 <option value="XAT-2026">XAT 2026</option>
                 <option value="XAT-2025">XAT 2025</option>
                 <option value="XAT-2024">XAT 2024</option>

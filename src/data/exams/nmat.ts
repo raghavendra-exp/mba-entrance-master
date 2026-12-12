@@ -95,8 +95,8 @@ export const nmatVersions: Record<string, ExamInfo> = {
       examDates: 'Exam Delivery Window: November 2, 2026 – December 20, 2026',
       resultDate: 'Unofficial score visible immediately after test; Official Scaled Scorecard within 48 hours',
       scorecardValidity: 'Valid for Academic Year 2027-2028',
-      lastUpdated: '2026-12-06',
-      lastVerified: '2026-12-06'
+      lastUpdated: '2026-12-12',
+      lastVerified: '2026-12-12'
     },
     admissionSummary: {
       topInstitutes: [
