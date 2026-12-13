@@ -25,10 +25,10 @@ export const notificationsData: NotificationItem[] = [
   {
     id: 'notif-snap-2026-admitcard',
     exam: 'SNAP',
-    title: 'SNAP 2026 Test 1 Tomorrow (Dec 13) & Test 2 Admit Card Out (Dec 11)',
-    titleHindi: 'स्नैप 2026 टेस्ट 1 कल (13 दिसंबर) — टेस्ट 1 और टेस्ट 2 के एडमिट कार्ड जारी',
+    title: 'SNAP 2026 Test 1 (Dec 13) & Test 2 (Dec 19) Admit Cards Live on snaptest.org',
+    titleHindi: 'स्नैप 2026 टेस्ट 1 (13 दिसंबर) और टेस्ट 2 (19 दिसंबर) एडमिट कार्ड लाइव',
     stage: 'Exam',
-    date: '2026-12-12',
+    date: '2026-12-13',
     status: 'ACTIVE',
     officialUrl: 'https://www.snaptest.org',
     summary: 'SNAP Test 1 admit cards (Dec 7) and Test 2 admit cards (Dec 11) are live on snaptest.org ahead of Test 1 on Dec 13, Test 2 on Dec 19, and Test 3 on Dec 26 (admit card Dec 18). Carry a color A4 printout and valid photo ID.',
